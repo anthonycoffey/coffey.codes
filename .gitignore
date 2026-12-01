@@ -62,3 +62,6 @@ tmp/
 # .npmrc is committed (with env-var interpolation, no secrets) so Vercel
 # and other CI surfaces can resolve @anthonycoffey/* from GitHub Packages.
 # See .npmrc for setup notes.
+
+# Local private material, not for this public repo.
+/private/

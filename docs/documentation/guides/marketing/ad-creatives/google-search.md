@@ -10,7 +10,7 @@ Search is the highest-intent channel in the plan: the person is already looking 
 
 - **Match intent, not just keywords.** Group tightly so each ad group has one theme, one set of near-identical keywords, and one landing page. A visitor searching "hire senior react developer" and one searching "cheap website builder" are not the same person and must never hit the same ad.
 - **Put the keyword in the headline.** Google rewards (and users click) headlines that echo the query. If the ad group is "custom mobile app development," one pinned headline should contain that phrase.
-- **Credibility in limited characters.** Every RSA headline is 30 characters, descriptions 90. Anthony's differentiators (12 years, senior engineer, ships production code, Austin) must survive that compression.
+- **Credibility in limited characters.** Every RSA headline is 30 characters, descriptions 90. Anthony's differentiators (13 years, senior engineer, ships production code, Austin) must survive that compression.
 - **Negative keywords are the budget guardrail.** At $5/day, a handful of junk clicks burns the day. Exclude job-seeker, freelancer-marketplace, tutorial, salary, and free-tool intent aggressively.
 - **Landing-page match.** Route each ad group to the ICP-matched `/lp` page, never the homepage. See [`../landing-page-copywriting.md`](../landing-page-copywriting.md).
 - **Conversion tracking before spend.** Import the `form_submit` conversion into Google Ads before launching so bidding can optimize toward leads, not clicks. See [`../paid-ads-conversion-tracking.md`](../paid-ads-conversion-tracking.md).
@@ -44,26 +44,26 @@ Provide Google 10 to 15 headlines and 3 to 4 descriptions per ad group and let i
 
 ### Ad group: Practical AI -> `/lp/practical-ai`
 
-- **Headlines (30 char max each):** AI Integration, Done Right | Ship Practical AI, Not Hype | Senior AI Engineer, 12 Yrs | Production-Ready AI Builds | LLM & Automation Experts | Hands-On AI Engineering | Austin-Based AI Developer
-- **Descriptions (90 char max each):** Cut through the AI hype. A senior engineer integrates practical, production-ready AI. | 12 years shipping real software. LLM features, automation, and custom AI tools that run. | No slide decks. Working code, built on a solid engineering foundation. Book an intro call.
+- **Headlines (30 char max each):** AI Integration, Done Right | Ship Practical AI, Not Hype | Senior AI Engineer, 13 Yrs | Production-Ready AI Builds | LLM & Automation Experts | Hands-On AI Engineering | Austin-Based AI Developer
+- **Descriptions (90 char max each):** Cut through the AI hype. A senior engineer integrates practical, production-ready AI. | 13 years shipping real software. LLM features, automation, and custom AI tools that run. | No slide decks. Working code, built on a solid engineering foundation. Book an intro call.
 - **CTA/final URL:** `/lp/practical-ai` with the campaign UTM (see [`../tracking.md`](../tracking.md)).
 
 ### Ad group: Custom Web/Mobile -> `/lp/sme-web-mobile`
 
-- **Headlines:** Custom Web & Mobile Apps | Senior Full-Stack Developer | Built Right, Delivered On Time | 12 Years, Hands On Keyboard | Stop Fighting Unreliable Tech | Apps That Scale With You | No Junior Bait-and-Switch
-- **Descriptions:** One senior engineer owns delivery end to end. Custom web and mobile apps that last. | Tired of stalled projects and agency churn? Get dependable, on-time delivery. | 12 years building production systems. Book a free intro call to scope your project.
+- **Headlines:** Custom Web & Mobile Apps | Senior Full-Stack Developer | Built Right, Delivered On Time | 13 Years, Hands On Keyboard | Stop Fighting Unreliable Tech | Apps That Scale With You | No Junior Bait-and-Switch
+- **Descriptions:** One senior engineer owns delivery end to end. Custom web and mobile apps that last. | Tired of stalled projects and agency churn? Get dependable, on-time delivery. | 13 years building production systems. Book a free intro call to scope your project.
 - **Final URL:** `/lp/sme-web-mobile`
 
 ### Ad group: Small-business web -> `/lp/smb-web-marketing`
 
 - **Headlines:** Small Business Websites | A Site That Wins Customers | Web Plus Analytics Setup | Austin Web Developer | Professional, Not Templated | Built By a Senior Engineer | Sites That Do More Than Sit
-- **Descriptions:** A professional website wired with the analytics to show what actually works. | Your site should bring you customers, not just exist. Built by a senior engineer. | Austin-based, 12 years, local accountability. Book a free intro call.
+- **Descriptions:** A professional website wired with the analytics to show what actually works. | Your site should bring you customers, not just exist. Built by a senior engineer. | Austin-based, 13 years, local accountability. Book a free intro call.
 - **Final URL:** `/lp/smb-web-marketing`
 
 ### Ad group: Senior contract dev -> `/lp/strategic-partners`
 
-- **Headlines:** Senior Developer On Retainer | Ship Without the Hiring Loop | Lead Dev, Hands On Keyboard | 12 Years, No Ramp Needed | Embedded Senior Engineer | Staff Augmentation, Senior | Own Complex Builds End to End
-- **Descriptions:** Plug in a senior/lead developer without running a 6-month hiring loop. | Architecture, DevOps, and AI work owned end to end. No ramp, no overhead. | 12 years shipping production systems. Book a call to scope the engagement.
+- **Headlines:** Senior Developer On Retainer | Ship Without the Hiring Loop | Lead Dev, Hands On Keyboard | 13 Years, No Ramp Needed | Embedded Senior Engineer | Staff Augmentation, Senior | Own Complex Builds End to End
+- **Descriptions:** Plug in a senior/lead developer without running a 6-month hiring loop. | Architecture, DevOps, and AI work owned end to end. No ramp, no overhead. | 13 years shipping production systems. Book a call to scope the engagement.
 - **Final URL:** `/lp/strategic-partners`
 
 ## Ad extensions (assets)
@@ -71,7 +71,7 @@ Provide Google 10 to 15 headlines and 3 to 4 descriptions per ad group and let i
 Set these up once; they lift CTR at no extra cost:
 
 - **Sitelinks:** Case Studies (`/case-studies`), Portfolio (`/portfolio`), About/Contact.
-- **Callouts:** 12+ Years Experience, Senior Engineer, On-Time Delivery, Austin-Based, No Bait-and-Switch.
+- **Callouts:** 13 Years Experience, Senior Engineer, On-Time Delivery, Austin-Based, No Bait-and-Switch.
 - **Structured snippets:** Services -> Web Apps, Mobile Apps, AI Integration, Automation.
 - **Call extension** if you want phone leads (matches the phone field on the lead form).
 

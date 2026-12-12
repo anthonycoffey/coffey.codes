@@ -42,7 +42,7 @@ Reference copy and keywords: [`ad-creatives/google-search.md`](ad-creatives/goog
 5. [ ] **Negative keywords:** add the campaign-level starter list from the google-search doc (`free, cheap, jobs, salary, resume, course, tutorial, template, fiverr, upwork, wix, squarespace`, etc.).
 6. [ ] **Responsive search ad:** paste 10 to 15 headlines and 3 to 4 descriptions from the ad-group assets in the google-search doc. Pin the keyword headline to position 1.
 7. [ ] **Final URL:** the matched `/lp` page. **Tracking template / final-URL suffix (campaign level):** the canonical UTM from tracking.md, e.g. `utm_source=google_ads&utm_medium=cpc&utm_campaign=google_sme_web_mobile_q3&utm_content=rsa_v1&utm_term={keyword}`.
-8. [ ] **Extensions:** sitelinks (`/case-studies`, `/portfolio`, `/contact`), callouts (12+ Years, Senior Engineer, On-Time Delivery, Austin), structured snippets (Web Apps, Mobile Apps, AI Integration), call extension if you want phone leads.
+8. [ ] **Extensions:** sitelinks (`/case-studies`, `/portfolio`, `/contact`), callouts (13 Years, Senior Engineer, On-Time Delivery, Austin), structured snippets (Web Apps, Mobile Apps, AI Integration), call extension if you want phone leads.
 9. [ ] Confirm the conversion action shows in the campaign's "Conversions" column setup.
 10. [ ] Publish.
 

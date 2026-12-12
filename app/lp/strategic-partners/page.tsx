@@ -22,7 +22,7 @@ const LP_OG_IMAGE = `${baseUrl}/og?title=${encodeURIComponent(LP_TITLE)}&categor
 export const metadata: Metadata = {
   title: LP_TITLE,
   description:
-    'Embedded senior developer / lead dev for agencies, startups, and tech teams. 12+ years shipping production work in architecture, DevOps, and practical AI integration — no ramp, no hiring loop.',
+    'Embedded senior developer / lead dev for agencies, startups, and tech teams. 13 years shipping production work in architecture, DevOps, and practical AI integration — no ramp, no hiring loop.',
   alternates: { canonical: '/lp/strategic-partners' },
   openGraph: {
     title: LP_TITLE,
@@ -89,7 +89,7 @@ export default function StrategicPartnersLandingPage() {
         title="Plug in a lead developer without the hiring loop."
         subhead="For agencies and teams that need experienced hands to ship a critical project without ramp. A senior engineer embeds on retainer and owns complex architecture, DevOps, and AI work end to end."
         credibility={[
-          '12+ years owning delivery of complex builds',
+          '13 years owning delivery of complex builds',
           'No ramp: senior from day one, hands on the keyboard',
           'Embedded on retainer, not a strategy seat',
         ]}

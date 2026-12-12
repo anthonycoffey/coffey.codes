@@ -5,7 +5,7 @@ This document outlines a content calendar focused on demonstrating **Dependable 
 **Core Principles:**
 
 - **Narrative Focus:** Every piece of content should reinforce the "Dependable Transformation" story – reliability, expertise, and tangible positive outcomes for clients.
-- **Unique Voice:** Share _your_ hard-won insights and opinions from 12 years of shipping production systems. Don't just state facts; offer perspective. This is what "Senior Hands on the Keyboard" sounds like in writing — the take only someone who's actually built the thing can give.
+- **Unique Voice:** Share _your_ hard-won insights and opinions from 13 years of shipping production systems. Don't just state facts; offer perspective. This is what "Senior Hands on the Keyboard" sounds like in writing — the take only someone who's actually built the thing can give.
 - **Show, Don't Just Tell:** Prioritize real examples and mini-case studies within posts. Elevate full case studies as cornerstone content.
 - **Generosity:** Offer genuine value and clear next steps that help the reader, building trust and demonstrating expertise.
 
@@ -58,7 +58,7 @@ _(Mix themes, prioritize showing transformation)_
   - "Data Prep for AI: Lessons Learned from the Trenches"
   - "Building Custom Chatbots That Actually Enhance Customer Experience" (Focus on practical application)
 - **Expert Insights from the Keyboard:**
-  - "Lessons from 12 Years: Avoiding Common Pitfalls in Complex Software Projects"
+  - "Lessons from 13 Years: Avoiding Common Pitfalls in Complex Software Projects"
   - "Serverless: Hype vs. Reality for Cost-Effective Backends (My Take)"
   - "Architecting for Failure: Building Resilient Systems"
 - **More Transformation Stories (Case Studies):** Continue developing as projects complete.

@@ -30,7 +30,7 @@ The H1 does one job: make a specific, believable promise to one audience. Formul
 Rules for headlines:
 
 - One promise. If the headline has an "and" joining two unrelated outcomes, split into H1 and sub-headline.
-- Concrete noun over abstraction. "Custom apps" beats "digital solutions." "12 years shipping production systems" beats "extensive experience."
+- Concrete noun over abstraction. "Custom apps" beats "digital solutions." "13 years shipping production systems" beats "extensive experience."
 - No tricolons (`fast, reliable, scalable`). Pick the one true adjective. This is Rule 2 and it is the fastest way to spot template copy.
 - The sub-headline earns the headline: it names the mechanism ("built directly by a senior engineer, not handed to a junior") or the who ("for established SMEs tired of agency churn").
 

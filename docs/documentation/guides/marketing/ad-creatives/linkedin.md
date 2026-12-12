@@ -6,7 +6,7 @@ This document provides example ad copy frameworks for LinkedIn campaigns, based 
 
 - **Targeting:** Leverage LinkedIn's precise targeting (Job Title, Industry, Company Size, Skills) to reach decision-makers within ICPs.
 - **Professional Tone:** Maintain a professional and value-driven tone suitable for the platform.
-- **Highlight Experience:** Consistently mention the 12 years of experience to build credibility.
+- **Highlight Experience:** Consistently mention the 13 years of experience to build credibility.
 - **Focus on Solutions:** Translate technical skills into business benefits (reliability, scalability, efficiency, innovation).
 - **Address Pain Points:** Speak directly to the challenges of each ICP.
 - **Clear UVP:** Incorporate elements of the Unique Value Proposition (from `uvp.md`).
@@ -20,16 +20,16 @@ This document provides example ad copy frameworks for LinkedIn campaigns, based 
 
 ### Ad Example 1.1 (Focus: Reliability & Experience)
 
-- **Image:** Professional headshot or clean graphic with "12 Years Experience" overlay.
+- **Image:** Professional headshot or clean graphic with "13 Years Experience" overlay.
 - **Headline:** Stop Rewriting Code: Get Scalable Web/Mobile Apps Built Right.
-- **Body:** Frustrated with unreliable developers or projects stalling? Leverage 12 years of full-stack expertise (Node, Python, React/Native) to build robust, maintainable applications that drive business growth. Based in Austin, serving clients globally. Let's discuss your project roadmap. #SoftwareDevelopment #WebDev #MobileApps #NodeJS #Python #React
+- **Body:** Frustrated with unreliable developers or projects stalling? Leverage 13 years of full-stack expertise (Node, Python, React/Native) to build robust, maintainable applications that drive business growth. Based in Austin, serving clients globally. Let's discuss your project roadmap. #SoftwareDevelopment #WebDev #MobileApps #NodeJS #Python #React
 - **CTA:** Request Consultation
 
 ### Ad Example 1.2 (Focus: Modernization & Scalability)
 
 - **Image:** Abstract graphic representing growth or system upgrade.
 - **Headline:** Modernize Your Legacy Systems. Scale with Confidence.
-- **Body:** Is outdated software holding your business back? Bring in a senior engineer (12 yrs) who specializes in modernizing and scaling web/mobile applications (Node.js, Python, Cloud) — hands-on the keyboard from day one. Based in Austin.
+- **Body:** Is outdated software holding your business back? Bring in a senior engineer (13 yrs) who specializes in modernizing and scaling web/mobile applications (Node.js, Python, Cloud) — hands-on the keyboard from day one. Based in Austin.
 - **CTA:** Learn More (Link to Web/Mobile Service Page)
 
 ## Ad Examples: Targeting ICP 2 (Businesses Exploring Practical AI)
@@ -40,14 +40,14 @@ This document provides example ad copy frameworks for LinkedIn campaigns, based 
 
 - **Image:** Clean graphic illustrating AI concepts (e.g., connected nodes) or a professional headshot.
 - **Headline:** Practical AI, Built by an Engineer Who Ships.
-- **Body:** Cut through the AI hype. With 12+ years writing production software, I plug in as a senior engineer to actually implement practical AI — LLM integration, automation, custom models — grounded in solid architecture. Hands-on the keyboard, no slide-deck deliverables. #PracticalAI #LLM #SoftwareEngineering #AustinTech
+- **Body:** Cut through the AI hype. With 13 years writing production software, I plug in as a senior engineer to actually implement practical AI — LLM integration, automation, custom models — grounded in solid architecture. Hands-on the keyboard, no slide-deck deliverables. #PracticalAI #LLM #SoftwareEngineering #AustinTech
 - **CTA:** Book Intro Call (Link to scheduling tool or Contact Page)
 
 ### Ad Example 2.2 (Focus: Specific AI Use Case - Automation)
 
 - **Image:** Graphic illustrating process automation or efficiency gains.
 - **Headline:** Automate Processes with Custom AI, Built by an Engineer.
-- **Body:** Ready to use AI for efficiency but unsure where to start? Bring in a senior dev (12 yrs) to scope and ship a real automation pilot — workflow integration, data processing, the works — on a reliable engineering foundation. Working code, not a roadmap deck.
+- **Body:** Ready to use AI for efficiency but unsure where to start? Bring in a senior dev (13 yrs) to scope and ship a real automation pilot — workflow integration, data processing, the works — on a reliable engineering foundation. Working code, not a roadmap deck.
 - **CTA:** Visit Website (Link to AI Service Page)
 
 ## Testing & Optimization

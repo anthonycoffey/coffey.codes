@@ -26,7 +26,7 @@ There are four live landing pages under `app/lp/`, and they map one-to-one onto 
 ### `/lp/sme-web-mobile` -> ICP 1 (Project Certainty)
 
 - **Who:** Established SMEs tired of unreliable developers and agency churn, needing custom web and mobile applications that reliably fuel growth.
-- **UVP carried:** Project Certainty plus Built for Future Growth. A senior developer who owns delivery, 12 years of experience, no junior bait-and-switch.
+- **UVP carried:** Project Certainty plus Built for Future Growth. A senior developer who owns delivery, 13 years of experience, no junior bait-and-switch.
 - **Primary anxiety to answer:** "The last team missed the deadline and left a mess." Answer with reliability, ownership, and on-time/on-spec delivery.
 - **`LeadForm` attribution:** `formName="lp_sme_web_mobile"`.
 - **Traffic:** Google Search on custom-development and app-development intent; Meta for growth-stage SME owners.

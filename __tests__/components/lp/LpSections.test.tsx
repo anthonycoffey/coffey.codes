@@ -13,7 +13,7 @@ describe('LpHero', () => {
         eyebrow="Practical AI"
         title="Ship AI that actually works"
         subhead="Built by a senior engineer."
-        credibility={['12+ years shipping production software', 'Austin, Texas']}
+        credibility={['13 years shipping production software', 'Austin, Texas']}
         formHeading="Discuss your AI initiative"
         form={<div data-testid="form-island" />}
       />,
@@ -24,7 +24,7 @@ describe('LpHero', () => {
     ).toBeInTheDocument();
     expect(screen.getByText('Practical AI')).toBeInTheDocument();
     expect(
-      screen.getByText(/12\+ years shipping production software/i),
+      screen.getByText(/13 years shipping production software/i),
     ).toBeInTheDocument();
     expect(screen.getByTestId('form-island')).toBeInTheDocument();
 

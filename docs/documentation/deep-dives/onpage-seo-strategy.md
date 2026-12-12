@@ -37,7 +37,7 @@ This document outlines the strategy used for implementing on-page SEO metadata (
   - Files: `app/page.tsx`, `app/contact/page.tsx`, `app/case-studies/page.tsx`
   - Method: Export a static `metadata` object with predefined `title` (using standard format, except for Home) and `description`.
   - Example Title (Home): `Anthony Coffey | Solutions Architect & AI/ML Specialist` (Note: Homepage uses Name | Title format as per specific request)
-  - Example Description (Home): `Partner with Anthony Coffey, Solutions Architect & AI/ML Specialist, for reliable, production-ready software. Leverage 12+ years of expertise for scalable web/mobile apps and practical AI/ML integration.`
+  - Example Description (Home): `Partner with Anthony Coffey, Solutions Architect & AI/ML Specialist, for reliable, production-ready software. Leverage 13 years of expertise for scalable web/mobile apps and practical AI/ML integration.`
 
 - **Section Layouts (Handling Client Component Pages like Portfolio):**
 

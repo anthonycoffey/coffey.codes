@@ -16,7 +16,7 @@ import {
 
 const LP_TITLE = 'Custom Web & Mobile Apps for Growing SMEs';
 const LP_DESCRIPTION =
-  'Reliable, scalable web and mobile apps built directly by a senior engineer with 12+ years shipping production systems.';
+  'Reliable, scalable web and mobile apps built directly by a senior engineer with 13 years shipping production systems.';
 const LP_OG_IMAGE = `${baseUrl}/og?title=${encodeURIComponent(LP_TITLE)}&category=${encodeURIComponent('Web & Mobile')}`;
 
 export const metadata: Metadata = {
@@ -89,7 +89,7 @@ export default function SmeWebMobileLandingPage() {
         title="Stop fighting unreliable tech. Get apps built to last."
         subhead="For established businesses tired of stalled projects and agency churn. One senior engineer owns your custom web or mobile build end to end, and delivers on time and to spec."
         credibility={[
-          '12+ years building production web and mobile applications',
+          '13 years building production web and mobile applications',
           'One senior engineer owns delivery, no junior bait-and-switch',
           'On time and on spec, with no surprises at the deadline',
         ]}

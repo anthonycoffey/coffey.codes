@@ -24,7 +24,7 @@ Each example below gives: **Primary text** (the body above the image), **Headlin
 
 ### Ad 2.1 (Focus: cut the hype)
 
-- **Primary text:** Everyone is selling you AI. Almost nobody ships it. I am a senior engineer with 12 years building production software, and I integrate practical AI (LLM features, automation, custom tools) into your business so it actually runs in production, not in a demo. Working code, not a slide deck.
+- **Primary text:** Everyone is selling you AI. Almost nobody ships it. I am a senior engineer with 13 years building production software, and I integrate practical AI (LLM features, automation, custom tools) into your business so it actually runs in production, not in a demo. Working code, not a slide deck.
 - **Headline:** Cut through the AI hype. Get AI that ships.
 - **Description:** Production-ready AI, built by a senior engineer.
 - **Creative:** Photo of Anthony at work, or a clean single-image graphic. Avoid stock "glowing brain" AI clip art.
@@ -46,7 +46,7 @@ Each example below gives: **Primary text** (the body above the image), **Headlin
 
 ### Ad 1.1 (Focus: reliability)
 
-- **Primary text:** Tired of unreliable developers and projects that stall? Bring on one senior engineer who owns delivery end to end. 12 years building custom web and mobile apps that hold up in production. No agency churn, no junior bait-and-switch, no surprises at the deadline.
+- **Primary text:** Tired of unreliable developers and projects that stall? Bring on one senior engineer who owns delivery end to end. 13 years building custom web and mobile apps that hold up in production. No agency churn, no junior bait-and-switch, no surprises at the deadline.
 - **Headline:** Stop fighting unreliable tech.
 - **Description:** Custom apps built to last, delivered on time.
 - **Creative:** Photo of Anthony, or a clean product-UI mockup.
@@ -55,7 +55,7 @@ Each example below gives: **Primary text** (the body above the image), **Headlin
 
 ### Ad 1.2 (Focus: growth)
 
-- **Primary text:** Your business outgrew the tool you started with. I build custom web and mobile applications designed to scale with you, so the software stops being the thing that holds growth back. Senior engineer, 12 years, hands on the keyboard from day one.
+- **Primary text:** Your business outgrew the tool you started with. I build custom web and mobile applications designed to scale with you, so the software stops being the thing that holds growth back. Senior engineer, 13 years, hands on the keyboard from day one.
 - **Headline:** Apps built for where your business is going.
 - **Description:** Senior engineering, dependable delivery.
 - **Creative:** Growth-themed graphic or device mockup.
@@ -77,7 +77,7 @@ Each example below gives: **Primary text** (the body above the image), **Headlin
 
 ### Ad 3.2 (Focus: local + accountable)
 
-- **Primary text:** Need a professional website from someone who picks up the phone? Austin-based senior engineer, 12 years, building sites for local businesses with the analytics setup most shops skip. Local accountability, no offshore handoff.
+- **Primary text:** Need a professional website from someone who picks up the phone? Austin-based senior engineer, 13 years, building sites for local businesses with the analytics setup most shops skip. Local accountability, no offshore handoff.
 - **Headline:** A professional site, built by someone you can reach.
 - **Description:** Austin-based. Senior engineer. Dependable.
 - **Creative:** Austin-flavored or personal photo.

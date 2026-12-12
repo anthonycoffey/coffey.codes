@@ -87,9 +87,9 @@ export default function PracticalAiLandingPage() {
       <LpHero
         eyebrow="Practical AI"
         title="Cut through the AI hype. Get AI that ships."
-        subhead="For businesses that want working AI, not another demo. A senior engineer with 12 years of production experience builds the LLM features, automations, and custom tools that actually run in production."
+        subhead="For businesses that want working AI, not another demo. A senior engineer with 13 years of production experience builds the LLM features, automations, and custom tools that actually run in production."
         credibility={[
-          '12+ years shipping production software, now applied to AI',
+          '13 years shipping production software, now applied to AI',
           'LLM integration, automation, and custom tooling on a solid foundation',
           'Hands on the keyboard, no slide-deck deliverables',
         ]}

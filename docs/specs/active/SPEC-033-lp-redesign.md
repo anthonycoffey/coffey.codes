@@ -33,7 +33,7 @@ The four `/lp` ad landing pages share one dated layout (a plain hero + two-colum
 ### Nice to have
 
 - Message-match hooks: each hero headline stays consistent with the ad copy in the ad-creative docs.
-- A compact credibility strip (12+ years, senior engineer, Austin) near the form.
+- A compact credibility strip (13 years, senior engineer, Austin) near the form.
 
 ### Non-goals
 
